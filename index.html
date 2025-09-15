@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="./main.js"></script>
+
+    <title>Frontend Mentor | Tip calculator app</title>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <!-- left -->
+        <div class="card-bill">
+          <div class="card-total">
+            <label for="bill" class="card-total__bill">Bill</label>
+            <div class="input-group">
+              <span class="input-icon"
+                ><img src="./images/icon-dollar.svg" alt=""
+              /></span>
+              <input
+                type="number"
+                id="bill"
+                name="bill"
+                class="card-total__input input-right"
+              />
+            </div>
+          </div>
+          <div class="card-tips">
+            <p class="card-tips__name">Select tip %</p>
+            <div class="card-tips__grids">
+              <button class="card-tips__grids--option">5%</button>
+              <button class="card-tips__grids--option">10%</button>
+              <button class="card-tips__grids--option">15%</button>
+              <button class="card-tips__grids--option">25%</button>
+              <button class="card-tips__grids--option">50%</button>
+              <!-- <button class="card-tips__grids--option">custome</button> -->
+              <input
+                type="number"
+                id="custom"
+                class="card-tips__grids--custom"
+                placeholder="Custom"
+              />
+            </div>
+          </div>
+          <div class="card-people">
+            <div class="card-people__error">
+              <label for="people" class="card-people__total"
+                >Number of People</label
+              >
+              <p
+                aria-live="polite"
+                id="people-error"
+                class="text-danger small"
+              ></p>
+            </div>
+            <div class="input-group">
+              <span class="input-icon"
+                ><img src="./images/icon-person.svg" alt=""
+              /></span>
+              <input
+                type="number"
+                id="people"
+                name="people"
+                class="card-people__input input-right"
+              />
+            </div>
+          </div>
+        </div>
+        <!-- right -->
+        <div class="card-calc">
+          <div class="card-calc__details">
+            <div class="card-calc__tips">
+              <div class="card-calc__tip">
+                <span>Tip Amount</span>
+                <p>/ Person</p>
+              </div>
+              <div class="card-calc__tips--total">0.00</div>
+            </div>
+
+            <div class="card-calc__totals">
+              <div class="card-calc__total-info">
+                <span>Tip Amount</span>
+                <p>/ Person</p>
+              </div>
+              <div class="card-calc__total--value">0.00</div>
+            </div>
+          </div>
+
+          <div class="card-calc__reset">
+            <button class="card-calc__reset-btn">Reset</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
